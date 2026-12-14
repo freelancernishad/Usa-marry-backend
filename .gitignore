@@ -6,7 +6,6 @@
 /storage/*.key
 /storage/pail
 /vendor 
-.env
 .env.backup
 .phpactor.json
 .phpunit.result.cache
